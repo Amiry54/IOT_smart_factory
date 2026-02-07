@@ -1,0 +1,61 @@
+[
+    {
+        "id": "b2b48fc963188145",
+        "type": "ui_led",
+        "z": "081f9a601ffba67b",
+        "order": 4,
+        "group": "bb34a83892181917",
+        "width": 0,
+        "height": 0,
+        "label": "Temperature Alert",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#ff0000",
+                "value": "1",
+                "valueType": "str"
+            },
+            {
+                "color": "#008000",
+                "value": "0",
+                "valueType": "str"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "Temperature Alert LED",
+        "x": 960,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "bb34a83892181917",
+        "type": "ui_group",
+        "name": "Dashboard",
+        "tab": "899ab536bd928623",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "899ab536bd928623",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "6f06143282e61298",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-contrib-ui-led": "0.4.11",
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
